@@ -2,7 +2,7 @@ Welcome to the OSaaS wiki!
 
 ### Specification
 
-see here [specification](./specification.md).
+see here [specification](./specification).
 
 # About
 
