@@ -1,6 +1,6 @@
 Welcome to the OSaaS wiki!
 
-# Specification
+### Specification
 
 see here [specification](./specification.md).
 
