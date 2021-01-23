@@ -1,6 +1,6 @@
 # Specification
 
-Here will be defined the structure of the application and the content of the protocols and APIs for OSaaS
+In fact, we will skip the plugin building shennanigans, since it's only useful on one platform. Also, why not have everything build from source?
 
 ## CLI launcher
 
